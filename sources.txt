@@ -1,0 +1,7 @@
+src/fitness/lab6/Main.java
+src/fitness/lab6/TrainingLoadCalculator.java
+src/fitness/lab6/stub/A1CollectWorkoutData.java
+src/fitness/lab6/stub/A2AnalyzeResults.java
+src/fitness/lab6/stub/A31PreparePlanningData.java
+src/fitness/lab6/stub/A33AssembleWorkoutDraft.java
+src/fitness/lab6/stub/A4ApproveTrainingPlan.java
